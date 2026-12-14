@@ -2,9 +2,11 @@
 
 ## Projektin tausta
 
-Tämä projekti on toteutettu osana Taitotalon **Edistyneen data-analytiikan osaaja -koulutusta (2026)** ja toimii työnäytteenä henkilökohtaisessa data-analytiikan portfoliossani.
+## Projektin tausta
 
-Olen täydentänyt koulutuksessa tehtyä harjoitusta laajemmalla datan tarkastelulla, tulosten tulkinnalla, visualisoinneilla ja dokumentaatiolla. Tavoitteena on havainnollistaa oppimaani sekä kehittää osaamistani data-analytiikan ja koneoppimisen parissa.
+Tämä projekti on toteutettu osana **Edistyneen data-analytiikan osaaja -koulutusta (2026)** ja toimii työnäytteenä henkilökohtaisessa data-analytiikan portfoliossani.
+
+Olen täydentänyt koulutuksessa tehtyä harjoitusta laajemmalla datan tarkastelulla, tulosten tulkinnalla, visualisoinneilla ja dokumentaatiolla omaan oppimistarkoitukseen. Tavoitteena on havainnollistaa oppimaani sekä kehittää osaamistani data-analytiikan ja koneoppimisen parissa.
 
 ## Projektin tavoitteet
 
